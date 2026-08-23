@@ -8,8 +8,16 @@ class Rsvp extends Model
 {
     protected $fillable = [
         'name',
+        'attending',
         'guests',
         'phone',
         'message',
     ];
+
+    protected function casts(): array
+    {
+        return [
+            'attending' => 'boolean',
+        ];
+    }
 }
