@@ -5,12 +5,14 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/imagen/{image}', function (string $image) {
-    abort_unless(in_array($image, ['cris', 'fondo', 'logo'], true), 404);
+    abort_unless(in_array($image, ['cris', 'fondo', 'logo', 'pozole', 'duende'], true), 404);
 
     $files = [
         'cris' => ['1.jpeg', 'image/jpeg'],
         'fondo' => ['spider-man-brand-5433x2160-26134.jpg', 'image/jpeg'],
         'logo' => ['pngegg.png', 'image/png'],
+        'pozole' => ['pozole.png', 'image/png'],
+        'duende' => ['duendeverde.png', 'image/png'],
     ];
 
     return response()->file(

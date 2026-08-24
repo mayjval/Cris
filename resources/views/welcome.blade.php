@@ -11,6 +11,9 @@
     @media(max-width:650px){.hero{min-height:0;background-position:62% center}.hero:before{background:linear-gradient(90deg,rgba(3,12,23,.97),rgba(3,12,23,.72)),linear-gradient(0deg,rgba(3,12,23,.95),transparent 45%)}.nav{padding:18px 6%}.brand{font-size:1.45rem}.nav a{padding:12px;font-size:.6rem}.wrap{min-height:0;padding:8vh 6% 22px;align-items:flex-start}.copy{width:100%}h1{font-size:clamp(4.25rem,19vw,5.4rem)}.copy>p:not(.eyebrow){max-width:94%;margin:23px 0;font-size:.8rem}.button{min-height:46px}.host{position:relative;right:auto;bottom:auto;width:min(58vw,250px);min-width:0;margin:22px 6% 24px auto}.host img{height:auto;aspect-ratio:4/5;object-position:68% center}.details{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:17px 4%;backdrop-filter:none}.detail b{font-size:.62rem}.detail span{font-size:.5rem;letter-spacing:.06em}.confirm-box{grid-template-columns:1fr;gap:25px}.confirm-box h2{font-size:3.5rem}.confirm-section{padding:58px 6%}.form{padding:20px;box-shadow:6px 6px var(--red)}.field input,.field textarea{font-size:16px}.split{grid-template-columns:1fr;gap:0}}@media(max-width:380px){.brand{font-size:1.25rem}.nav a{padding:10px 8px}.details{grid-template-columns:1fr}.detail{padding:4px 0}.actions>*{width:100%;text-align:center}}
     .webs{position:absolute;z-index:1;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;filter:drop-shadow(0 0 3px rgba(184,225,255,.2))}.web{fill:none;stroke:#d9f2ff;stroke-linecap:round;vector-effect:non-scaling-stroke}.web-main{stroke-width:1.15;opacity:.38}.web-fine{stroke-width:.65;opacity:.27}.web-glint{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-dasharray:4 210;opacity:.75;animation:webGlint 7s ease-in-out infinite}.web-bottom{transform-origin:100% 100%}.web-thread{fill:none;stroke:#e8f8ff;stroke-width:.8;opacity:.28;vector-effect:non-scaling-stroke;animation:webSway 5s ease-in-out infinite}.web-drop{fill:#dff5ff;opacity:.5;filter:drop-shadow(0 0 2px #fff)}.confirm-box{z-index:2}.confirm-webs{position:absolute;z-index:1;inset:0;width:100%;height:100%;pointer-events:none}.confirm-webs .strand{fill:none;stroke:#9fdcff;stroke-linecap:round;vector-effect:non-scaling-stroke}.confirm-webs .strong{stroke-width:1.2;opacity:.2}.confirm-webs .soft{stroke-width:.7;opacity:.14}.confirm-webs .shine{fill:none;stroke:#eafaff;stroke-width:1.7;stroke-dasharray:3 180;opacity:.45;animation:webGlint 8s 1.5s ease-in-out infinite}.confirm-webs .hanging{animation:webSway 6s ease-in-out infinite}@keyframes webGlint{0%,20%{stroke-dashoffset:220;opacity:0}35%{opacity:.8}65%{opacity:.45}85%,100%{stroke-dashoffset:0;opacity:0}}@keyframes webSway{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}@media(prefers-reduced-motion:reduce){.web-glint,.web-thread,.confirm-webs .shine,.confirm-webs .hanging{animation:none}}@media(max-width:650px){.webs{opacity:.72}.web-bottom{display:none}.confirm-webs{opacity:.65}.confirm-webs .web-center{display:none}}
     .mission-section{position:relative;overflow:hidden;padding:68px 6%;background:#06101c}.mission-grid{position:relative;z-index:2;width:min(1050px,100%);margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}.hud{padding:25px;border:1px solid #28709f;background:linear-gradient(135deg,rgba(15,60,91,.72),rgba(3,16,28,.94));box-shadow:inset 0 0 30px #1184c233,0 0 25px #0b5d9033;clip-path:polygon(0 12px,12px 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%)}.hud-label{margin:0 0 17px;color:#7cdaff;font-size:.63rem;font-weight:800;letter-spacing:.18em}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.time-unit{padding:15px 7px;border:1px solid #225b7e;background:#061522;text-align:center}.time-unit b{display:block;color:#fff;font:2.15rem Bangers,sans-serif;text-shadow:0 0 10px #47bfff}.time-unit span{color:#74b9dc;font-size:.52rem;font-weight:800;letter-spacing:.08em}.menu-card{position:relative;padding:26px 30px;background:var(--paper);color:var(--ink);box-shadow:9px 9px var(--red);transform:rotate(1deg)}.menu-card:before{content:"MENÚ DE LA MISIÓN";position:absolute;top:-14px;left:22px;padding:7px 12px;background:var(--yellow);font:1rem Bangers,sans-serif;letter-spacing:.07em;transform:rotate(-2deg)}.menu-card h2{margin:15px 0 12px;color:var(--red);font:3.2rem/.85 Bangers,sans-serif}.menu-list{display:grid;gap:10px;margin-top:20px}.menu-item{display:flex;justify-content:space-between;gap:14px;padding-bottom:9px;border-bottom:2px dotted #9ab1bf;font-size:.76rem;font-weight:800}.menu-item span:last-child{color:#0a5d99;text-align:right}.music-toggle{position:fixed;z-index:30;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;min-height:44px;padding:12px 15px;border:1px solid #74ccef;background:#071827;color:#fff;cursor:pointer;font:800 .62rem Montserrat,sans-serif;letter-spacing:.08em;box-shadow:4px 4px var(--red)}.music-toggle[aria-pressed="true"]{background:#0a5d99}.overlay{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:rgba(1,7,13,.94);opacity:0;visibility:hidden;transition:opacity .3s;overflow-y:auto}.overlay.show{opacity:1;visibility:visible}.mission-modal{position:relative;z-index:2;width:min(500px,100%);max-height:calc(100svh - 32px);overflow-y:auto;padding:40px 28px;border:1px solid #55b8ed;background:#071827;text-align:center;box-shadow:0 0 50px #0a6aa088}.mission-modal h2{margin:18px 0 8px;color:var(--red);font:4rem/.8 Bangers,sans-serif;-webkit-text-stroke:1px #fff;text-shadow:3px 3px #0a5d99}.mission-modal p{color:#bee5f7;font-size:.8rem;line-height:1.6}.mission-modal button{min-height:44px;padding:13px 18px;border:0;background:var(--red);color:#fff;cursor:pointer;font-weight:800}.mask{position:relative;width:150px;height:168px;margin:auto;overflow:hidden;clip-path:polygon(50% 0,90% 17%,100% 53%,82% 87%,50% 100%,18% 87%,0 53%,10% 17%);background:#ed2031;box-shadow:0 0 25px #ed203188}.mask:before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(ellipse at center,transparent 0 18px,#131b22 19px 20px,transparent 21px 36px),repeating-conic-gradient(from 10deg at 50% 50%,transparent 0 13deg,#131b22 14deg 15deg,transparent 16deg 29deg);opacity:.65}.eye{position:absolute;z-index:2;top:62px;width:48px;height:35px;background:#f7ffff;border:5px solid #111;opacity:0}.eye.left{left:-55px;clip-path:polygon(100% 0,85% 100%,0 35%)}.eye.right{right:-55px;clip-path:polygon(0 0,15% 100%,100% 35%)}.overlay.show .eye.left{animation:eyeLeft .75s .25s forwards}.overlay.show .eye.right{animation:eyeRight .75s .25s forwards}@keyframes eyeLeft{to{left:20px;opacity:1}}@keyframes eyeRight{to{right:20px;opacity:1}}.web-confetti{position:fixed;z-index:1;top:-35px;color:#dff6ff;font-size:22px;animation:webFall 2.8s linear forwards}@keyframes webFall{to{transform:translate(var(--drift),110vh) rotate(600deg);opacity:0}}.secret-modal h2{font-size:3.3rem}.secret-code{display:inline-block;margin:10px 0 22px;padding:9px 13px;background:var(--yellow);color:#071321!important;font-weight:800}.secret-burst{font-size:4rem;animation:secretPulse 1.2s ease-in-out infinite alternate}@keyframes secretPulse{to{transform:scale(1.15) rotate(8deg);filter:drop-shadow(0 0 12px #fff)}}
+    .symbiote-trigger{position:relative;display:grid;place-items:center;width:44px;height:48px;padding:3px;border:0;background:transparent;cursor:pointer;touch-action:manipulation}.symbiote-trigger:before{content:"";position:absolute;inset:0;border:2px solid transparent;border-radius:50%;transform:rotate(-90deg);transition:border-color .2s}.symbiote-trigger.charging:before{border-color:#fff;border-top-color:var(--red);animation:symbioteCharge 3s linear forwards}.symbiote-trigger .brand-logo{pointer-events:none}@keyframes symbioteCharge{to{transform:rotate(990deg);border-color:var(--red)}}.symbiote-layer{position:fixed;z-index:90;inset:0;pointer-events:none;opacity:0;visibility:hidden;overflow:hidden;transition:opacity .55s}.symbiote-layer:before,.symbiote-layer:after{content:"";position:absolute;width:65vw;height:135vh;top:-18vh;background:#020204;filter:drop-shadow(0 0 18px #fff2);transition:transform .8s cubic-bezier(.2,.8,.2,1)}.symbiote-layer:before{left:-30vw;border-radius:38% 62% 67% 33%/28% 36% 64% 72%;transform:translateX(-70%) rotate(8deg)}.symbiote-layer:after{right:-30vw;border-radius:64% 36% 31% 69%/61% 29% 71% 39%;transform:translateX(70%) rotate(-8deg)}body.symbiote .symbiote-layer{opacity:.92;visibility:visible}body.symbiote .symbiote-layer:before,body.symbiote .symbiote-layer:after{transform:translateX(0)}body.symbiote{filter:grayscale(1) contrast(1.14)}body.symbiote .brand-logo{filter:brightness(0) invert(1) drop-shadow(0 0 7px #fff)}body.symbiote .hero:before{background:linear-gradient(90deg,rgba(0,0,0,.99),rgba(0,0,0,.86) 42%,rgba(0,0,0,.46)),linear-gradient(0deg,#000,transparent 45%)}.symbiote-toast{position:fixed;z-index:120;top:max(18px,env(safe-area-inset-top));left:50%;max-width:calc(100vw - 30px);padding:12px 18px;border:1px solid #fff;background:#030303;color:#fff;font:800 .68rem Montserrat,sans-serif;letter-spacing:.1em;text-align:center;transform:translate(-50%,-150%);opacity:0;transition:.35s}.symbiote-toast.show{transform:translate(-50%,0);opacity:1}
+    body.symbiote .symbiote-layer{opacity:.22}.rescue-start{width:100%;min-height:46px;margin-top:20px;padding:12px;border:0;background:var(--red);color:#fff;cursor:pointer;font:800 .68rem Montserrat,sans-serif;letter-spacing:.1em;box-shadow:4px 4px #071321}.game-modal{width:min(590px,100%)}.game-head{display:flex;justify-content:space-between;gap:12px;margin:15px 0;color:#8edcff;font-size:.7rem;font-weight:800;letter-spacing:.08em}.game-arena{position:relative;width:100%;height:310px;overflow:hidden;border:1px solid #397ea7;background:radial-gradient(circle at center,#153b58,#06121d 70%);touch-action:manipulation;box-shadow:inset 0 0 35px #000}.game-arena:before{content:"";position:absolute;inset:0;opacity:.16;background:repeating-radial-gradient(circle at center,transparent 0 31px,#bde9ff 32px 33px,transparent 34px 62px),repeating-conic-gradient(from 10deg at center,transparent 0 14deg,#bde9ff 15deg 16deg,transparent 17deg 29deg)}.game-arena:after{content:"PELIGRO";position:absolute;right:8px;bottom:5px;color:#a6ff7b;font-size:.52rem;font-weight:800;letter-spacing:.18em;opacity:.55}.goblin{position:absolute;z-index:1;left:calc(100% - 135px);top:5px;width:125px;height:150px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 0 9px #76ff4b);transition:left .48s cubic-bezier(.2,.8,.2,1),top .48s cubic-bezier(.2,.8,.2,1),transform .2s;animation:goblinFloat .8s ease-in-out infinite alternate}.pozole-target{position:absolute;z-index:3;display:none;width:106px;height:82px;padding:3px;border:0;border-radius:45%;background:#fff5dd;cursor:pointer;box-shadow:0 0 0 3px var(--red),0 0 22px #ffd24e;transition:left .13s,top .13s;user-select:none;-webkit-user-select:none}.pozole-target img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}.pozole-target.active{display:grid;place-items:center;animation:targetPulse .5s ease-in-out infinite alternate}.game-arena.web-hit{animation:arenaHit .25s}.game-arena.web-hit .goblin{transform:rotate(10deg) scale(.9);filter:grayscale(.4) drop-shadow(0 0 14px #fff)}.web-impact{position:absolute;z-index:4;width:18px;height:18px;border:2px solid #e8f9ff;border-radius:50%;pointer-events:none;animation:impactBurst .45s ease-out forwards}.web-impact:before,.web-impact:after{content:"";position:absolute;left:7px;top:-10px;width:1px;height:34px;background:#e8f9ff}.web-impact:after{transform:rotate(90deg)}.game-status{min-height:44px;margin:15px 0 4px!important;color:#fff!important;font-weight:800}.game-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}.game-actions button{margin:0}.game-secondary{background:transparent!important;border:1px solid #77bddf!important}@keyframes targetPulse{to{transform:scale(1.07)}}@keyframes goblinFloat{to{margin-top:7px;filter:drop-shadow(0 0 15px #76ff4b)}}@keyframes arenaHit{50%{box-shadow:inset 0 0 45px #dff9ff,0 0 18px #dff9ff}}@keyframes impactBurst{to{transform:scale(4) rotate(135deg);opacity:0}}@media(max-width:700px){.game-arena{height:min(320px,46svh)}.pozole-target{width:91px;height:70px}.goblin{width:105px;height:128px;left:calc(100% - 112px)}}
+    .pozole-target{background:transparent;box-shadow:0 0 18px rgba(255,240,174,.42)}
     @media(max-width:900px){.copy{width:62%}.host{right:4%;width:220px;min-width:0}.confirm-box{gap:30px}.mission-grid{gap:32px}.menu-card h2{font-size:2.7rem}}
     @media(max-width:700px){body{min-width:0}.hero{background-position:64% center}.nav{padding:16px 5%}.nav a{min-height:44px;display:flex;align-items:center}.wrap{padding:42px 5% 24px}.copy{width:100%}.eyebrow{margin-bottom:18px}h1{font-size:clamp(4rem,20vw,5.4rem);line-height:.76}.copy>p:not(.eyebrow):not(.pozole){max-width:100%;margin:24px 0 13px;font-size:.84rem}.pozole{max-width:100%;margin-bottom:22px!important;font-size:1rem!important}.actions,.actions .button{width:100%}.actions .button{display:flex;align-items:center;justify-content:center;min-height:48px}.host{position:relative;inset:auto;width:min(72vw,280px);margin:24px 7% 30px auto;padding:7px}.host img{height:auto;aspect-ratio:4/5}.host-caption{font-size:1.2rem}.details{grid-template-columns:1fr 1fr;padding:15px 5%;gap:7px 12px}.detail:first-child{grid-column:1/-1;padding-bottom:9px;border-bottom:1px solid rgba(198,229,255,.2)}.detail b{font-size:.68rem}.detail span{font-size:.49rem}.mission-grid{grid-template-columns:1fr;gap:42px}.mission-section{padding:52px 5% 58px}.hud{padding:20px 14px}.hud-label{line-height:1.5}.countdown{grid-template-columns:1fr 1fr;gap:7px}.time-unit{padding:13px 4px}.time-unit b{font-size:2rem}.menu-card{margin-right:7px;padding:27px 22px 22px;transform:none;box-shadow:7px 7px var(--red)}.menu-card h2{font-size:2.7rem}.menu-item{font-size:.71rem}.confirm-section{padding:54px 5% 66px}.confirm-box{grid-template-columns:1fr;gap:26px}.confirm-box h2{font-size:3.4rem}.confirm-box>div>p{max-width:95%}.form{width:100%;padding:19px 16px;box-shadow:6px 6px var(--red)}.choices,.split{grid-template-columns:1fr;gap:0}.choices{gap:8px}.choice{min-height:46px}.field{margin-bottom:15px}.field input,.field textarea{min-height:46px;font-size:16px}.field textarea{min-height:90px}.submit{min-height:50px}.privacy{line-height:1.55!important}.music-toggle{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));padding:10px 12px}.mission-modal{padding:28px 18px}.mission-modal h2,.secret-modal h2{font-size:3rem}.mask{width:118px;height:132px}.eye{top:49px;width:40px;height:29px}.overlay.show .eye.left{animation-name:eyeLeftMobile}.overlay.show .eye.right{animation-name:eyeRightMobile}@keyframes eyeLeftMobile{to{left:14px;opacity:1}}@keyframes eyeRightMobile{to{right:14px;opacity:1}}}
     @media(max-width:360px){.brand{font-size:1.18rem}.nav a{padding:10px 8px;font-size:.55rem}h1{font-size:3.85rem}.countdown{grid-template-columns:1fr 1fr}.menu-item{align-items:flex-start;flex-direction:column;gap:3px}.menu-item span:last-child{text-align:left}.music-toggle #musicLabel{display:none}.music-toggle{width:46px;justify-content:center;padding:8px}.mission-modal h2,.secret-modal h2{font-size:2.55rem}.secret-code{font-size:.72rem}}
@@ -35,7 +38,7 @@
       <path class="web-thread" d="M1235 0 C1230 98 1250 176 1238 267 C1232 307 1237 335 1247 368"/>
       <circle class="web-drop" cx="1247" cy="371" r="2.5"/>
     </svg>
-    <nav class="nav"><div class="brand"><img class="brand-logo" src="{{ route('event.image','logo') }}" alt="">SPIDER-MAN</div><a href="#confirmar">CONFIRMAR</a></nav>
+    <nav class="nav"><div class="brand"><button class="symbiote-trigger" id="symbioteTrigger" type="button" aria-label="Mantén presionado para activar el modo simbionte"><img class="brand-logo" src="{{ route('event.image','logo') }}" alt=""></button>SPIDER-MAN</div><a href="#confirmar">CONFIRMAR</a></nav>
     <main class="wrap"><div class="copy"><p class="eyebrow">¡SE BUSCAN SUPERHÉROES!</p><h1>LA FIESTA<br>DE <span>CRIS</span></h1><p>La misión más divertida del año está por comenzar. Ponte tu traje favorito y acompáñanos a celebrar el nivel 23 de Cris.</p><p class="pozole">Después de salvar el multiverso… ¡habrá pozole para recargar poderes!</p><div class="actions"><a class="button" href="#confirmar">UNIRME A LA MISIÓN</a></div></div></main>
     <a class="host" id="secretTarget" href="{{ route('rsvp.login') }}" aria-label="Abrir el protocolo del traje"><img src="{{ route('event.image','cris') }}" alt="Cris con traje de Spider-Man"><span class="host-caption">CRIS <span>NIVEL 23</span></span></a>
     <footer class="details"><div class="detail"><b>SÁBADO 29 DE AGOSTO</b><span>Fecha de la misión</span></div><div class="detail"><b>2:00 P. M.</b><span>Hora de reunión</span></div><div class="detail"><b>CASA DE CRIS</b><span>Base secreta</span></div></footer>
@@ -43,7 +46,7 @@
   <section class="mission-section">
     <div class="mission-grid">
       <div class="hud"><p class="hud-label">SISTEMA STARK · CUENTA REGRESIVA</p><div class="countdown" id="countdown"><div class="time-unit"><b id="days">00</b><span>DÍAS</span></div><div class="time-unit"><b id="hours">00</b><span>HORAS</span></div><div class="time-unit"><b id="minutes">00</b><span>MINUTOS</span></div><div class="time-unit"><b id="seconds">00</b><span>SEGUNDOS</span></div></div></div>
-      <article class="menu-card"><h2>RECARGA TUS PODERES</h2><p>Todo héroe necesita combustible antes de volver a salvar el multiverso.</p><div class="menu-list"><div class="menu-item"><span>🥣 Pozole</span><span>Recarga principal</span></div><div class="menu-item"><span>🕸️ Tostadas</span><span>Discos arácnidos</span></div><div class="menu-item"><span>⚡ Poderes extra</span><span>Guarniciones secretas</span></div></div></article>
+      <article class="menu-card"><h2>RECARGA TUS PODERES</h2><p>Todo héroe necesita combustible antes de volver a salvar el multiverso.</p><div class="menu-list"><div class="menu-item"><span>🥣 Pozole</span><span>Recarga principal</span></div><div class="menu-item"><span>🕸️ Tostadas</span><span>Discos arácnidos</span></div><div class="menu-item"><span>⚡ Poderes extra</span><span>Guarniciones secretas</span></div></div><button class="rescue-start" id="openRescue" type="button">RESCATAR EL POZOLE</button></article>
     </div>
   </section>
   <section class="confirm-section" id="confirmar">
@@ -70,6 +73,7 @@
       <button class="submit" type="submit">GUARDAR RESPUESTA</button><p class="privacy">Tu respuesta quedará guardada de forma privada. Tu teléfono sólo se usará para comunicarnos contigo sobre la fiesta.</p>
     </form>
   </div></section>
+  <div class="symbiote-layer" aria-hidden="true"></div><div class="symbiote-toast" id="symbioteToast" role="status"></div>
   <audio id="ambientMusic" src="{{ route('event.music') }}" loop preload="metadata"></audio>
   <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false"><span id="musicIcon">♪</span><span id="musicLabel">ACTIVAR MÚSICA</span></button>
 
@@ -78,6 +82,9 @@
   </div>
   <div class="overlay" id="secretOverlay" role="dialog" aria-modal="true" aria-labelledby="secretTitle">
     <div class="mission-modal secret-modal"><div class="secret-burst">🕷️</div><h2 id="secretTitle">ARCHIVO SECRETO</h2><p>Tu sentido arácnido encontró un mensaje oculto:</p><p class="secret-code">CON UN GRAN POZOLE VIENE UNA GRAN RESPONSABILIDAD</p><button type="button" data-close="secretOverlay">OCULTAR ARCHIVO</button></div>
+  </div>
+  <div class="overlay" id="rescueOverlay" role="dialog" aria-modal="true" aria-labelledby="rescueTitle">
+    <div class="mission-modal game-modal"><h2 id="rescueTitle">RESCATE DEL POZOLE</h2><p>¡El Duende Verde quiere llevárselo! Rescata el plato siete veces antes de que termine el tiempo.</p><div class="game-head"><span>RESCATES: <b id="gameScore">0/7</b></span><span>TIEMPO: <b id="gameTime">12</b>s</span></div><div class="game-arena" id="gameArena"><img class="goblin" id="greenGoblin" src="{{ route('event.image','duende') }}" alt="Duende Verde"><button class="pozole-target" id="pozoleTarget" type="button" aria-label="Rescatar el pozole"><img src="{{ route('event.image','pozole') }}" alt=""></button></div><p class="game-status" id="gameStatus">Pulsa iniciar cuando estés listo.</p><div class="game-actions"><button type="button" id="startGame">INICIAR RESCATE</button><button class="game-secondary" type="button" data-close="rescueOverlay">CERRAR MISIÓN</button></div></div>
   </div>
   <footer class="attribution"><a target="_blank" rel="noopener noreferrer" href="https://icons8.com/icon/984O1qYblSfw/spider-man-new">Icono Spider-Man nuevo</a> por <a target="_blank" rel="noopener noreferrer" href="https://icons8.com">Icons8</a></footer>
   <script>
@@ -133,6 +140,100 @@
       document.querySelector('#' + button.dataset.close).classList.remove('show');
     }));
 
+    const rescueOverlay = document.querySelector('#rescueOverlay');
+    const gameArena = document.querySelector('#gameArena');
+    const pozoleTarget = document.querySelector('#pozoleTarget');
+    const greenGoblin = document.querySelector('#greenGoblin');
+    const gameScore = document.querySelector('#gameScore');
+    const gameTime = document.querySelector('#gameTime');
+    const gameStatus = document.querySelector('#gameStatus');
+    const startGameButton = document.querySelector('#startGame');
+    let rescueScore = 0;
+    let rescueSeconds = 12;
+    let rescueInterval;
+    let goblinInterval;
+    let rescueRunning = false;
+    const movePozole = () => {
+      const padding = 10;
+      const maxX = Math.max(padding, gameArena.clientWidth - pozoleTarget.offsetWidth - padding);
+      const maxY = Math.max(padding, gameArena.clientHeight - pozoleTarget.offsetHeight - padding);
+      pozoleTarget.style.left = padding + Math.random() * (maxX - padding) + 'px';
+      pozoleTarget.style.top = padding + Math.random() * (maxY - padding) + 'px';
+    };
+    const moveGoblin = () => {
+      const maxX = Math.max(8, gameArena.clientWidth - greenGoblin.offsetWidth - 8);
+      const maxY = Math.max(8, gameArena.clientHeight - greenGoblin.offsetHeight - 8);
+      greenGoblin.style.left = Math.random() * maxX + 'px';
+      greenGoblin.style.top = Math.random() * maxY + 'px';
+    };
+    const finishRescue = won => {
+      rescueRunning = false;
+      clearInterval(rescueInterval);
+      clearInterval(goblinInterval);
+      pozoleTarget.classList.remove('active');
+      startGameButton.textContent = 'JUGAR DE NUEVO';
+      gameStatus.textContent = won ? '¡POZOLE A SALVO! La fiesta puede continuar.' : 'El Duende escapó con el pozole… ¡inténtalo otra vez!';
+      if (won) {
+        for (let i = 0; i < 18; i++) {
+          const piece = document.createElement('span');
+          piece.className = 'web-confetti';
+          piece.textContent = i % 2 ? '🕸' : '✦';
+          piece.style.left = Math.random() * 100 + 'vw';
+          piece.style.setProperty('--drift', (Math.random() * 140 - 70) + 'px');
+          rescueOverlay.appendChild(piece);
+          setTimeout(() => piece.remove(), 3200);
+        }
+        navigator.vibrate?.([70, 40, 70]);
+      }
+    };
+    const startRescue = () => {
+      clearInterval(rescueInterval);
+      clearInterval(goblinInterval);
+      rescueScore = 0;
+      rescueSeconds = 12;
+      rescueRunning = true;
+      gameScore.textContent = '0/7';
+      gameTime.textContent = '12';
+      gameStatus.textContent = '¡Rápido! Toca el pozole.';
+      startGameButton.textContent = 'REINICIAR';
+      pozoleTarget.classList.add('active');
+      requestAnimationFrame(movePozole);
+      moveGoblin();
+      goblinInterval = setInterval(moveGoblin, 760);
+      rescueInterval = setInterval(() => {
+        rescueSeconds--;
+        gameTime.textContent = rescueSeconds;
+        if (rescueSeconds <= 0) finishRescue(false);
+      }, 1000);
+    };
+    document.querySelector('#openRescue').addEventListener('click', () => rescueOverlay.classList.add('show'));
+    startGameButton.addEventListener('click', startRescue);
+    pozoleTarget.addEventListener('click', () => {
+      if (!rescueRunning) return;
+      rescueScore++;
+      gameScore.textContent = rescueScore + '/7';
+      gameArena.classList.remove('web-hit');
+      void gameArena.offsetWidth;
+      gameArena.classList.add('web-hit');
+      const impact = document.createElement('span');
+      impact.className = 'web-impact';
+      impact.style.left = (pozoleTarget.offsetLeft + pozoleTarget.offsetWidth / 2 - 9) + 'px';
+      impact.style.top = (pozoleTarget.offsetTop + pozoleTarget.offsetHeight / 2 - 9) + 'px';
+      gameArena.appendChild(impact);
+      setTimeout(() => impact.remove(), 500);
+      if (rescueScore >= 7) finishRescue(true);
+      else {
+        movePozole();
+        moveGoblin();
+      }
+    });
+    document.querySelector('[data-close="rescueOverlay"]').addEventListener('click', () => {
+      clearInterval(rescueInterval);
+      clearInterval(goblinInterval);
+      rescueRunning = false;
+      pozoleTarget.classList.remove('active');
+    });
+
     const successOverlay = document.querySelector('#successOverlay');
     if (successOverlay.classList.contains('show')) {
       for (let i = 0; i < 32; i++) {
@@ -163,6 +264,34 @@
         window.location.href = secretTarget.href;
       }, 700);
     });
+
+    const symbioteTrigger = document.querySelector('#symbioteTrigger');
+    const symbioteToast = document.querySelector('#symbioteToast');
+    let symbioteTimer;
+    let symbioteActivated = false;
+    const stopSymbioteCharge = () => {
+      clearTimeout(symbioteTimer);
+      symbioteTrigger.classList.remove('charging');
+    };
+    const startSymbioteCharge = event => {
+      event.preventDefault();
+      stopSymbioteCharge();
+      symbioteActivated = false;
+      symbioteTrigger.classList.add('charging');
+      symbioteTimer = setTimeout(() => {
+        symbioteActivated = true;
+        document.body.classList.toggle('symbiote');
+        const active = document.body.classList.contains('symbiote');
+        symbioteToast.textContent = active ? 'SIMBIONTE DETECTADO · MODO NEGRO ACTIVADO' : 'SIMBIONTE RETIRADO · SISTEMA RESTAURADO';
+        symbioteToast.classList.add('show');
+        navigator.vibrate?.([80, 40, 120]);
+        setTimeout(() => symbioteToast.classList.remove('show'), 2600);
+        stopSymbioteCharge();
+      }, 3000);
+    };
+    symbioteTrigger.addEventListener('pointerdown', startSymbioteCharge);
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(type => symbioteTrigger.addEventListener(type, stopSymbioteCharge));
+    symbioteTrigger.addEventListener('contextmenu', event => event.preventDefault());
   </script>
 </body>
 </html>
